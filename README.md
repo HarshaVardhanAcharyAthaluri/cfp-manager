@@ -1,1 +1,1 @@
-"# cfp-manager (CALL-FOR-PAPERS-MANAGER)" 
+# cfp-manager (CALL-FOR-PAPERS-MANAGER) 
